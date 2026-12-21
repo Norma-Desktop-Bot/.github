@@ -22,3 +22,18 @@ done
 | M2–4 | [Hardware](https://github.com/Norma-Desktop-Bot/norma-hardware/blob/main/TODO.md) | 首批选型、试装、单轴测试再上双轴 |
 
 变更串口字段先更新 Core 协议与样例，同步 Firmware 测试。更改硬件孔位后重新生成模型，同步到 Studio 并重建预览。开源许可和再分发范围由项目所有者确定。请勿提交私人对话、模型权重、凭证、签名文件或个人配置。
+
+## 复测
+
+在五个仓库的父目录运行 `python3 -B .github/verify.py`。基础项要求 Python 3.11+ 与 Node 22，检查跨仓文档、三份 GLB 数据、Core 单元测试及 Studio 的动作、按键、录音状态。
+
+可独立追加下列选项。检查不会自动连接或刷写板卡。
+
+| 参数 | 准备工作 | 内容 |
+|---|---|---|
+| --host | C99 编译器，用 CC 可指定 zig cc | Python 与 C 表情比对、去抖和看门狗 |
+| --usb | macOS 或 Linux，pyserial 3.5 | 真实 HTTP 与虚拟串口 |
+| --voice | Apple Silicon Mac，启动器安装的 Python 环境、中文声音与缓存权重 | 合成普通话、识别、偏好、自由聊天和语音输出 |
+| --board | PATH 中的 PlatformIO Core 6.x | 仅构建 ESP32-S3 固件 |
+
+首批到货请从 [无动力台架](https://github.com/Norma-Desktop-Bot/norma-hardware/blob/main/FIRST_BUILD.md) 和 [A0 协议](https://github.com/Norma-Desktop-Bot/norma-core/blob/main/docs/08-panel.md) 开始。
