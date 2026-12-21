@@ -26,7 +26,11 @@ def resolve(link,doc):
     link=unquote(link.split('#')[0])
     prefix='https://github.com/Norma-Desktop-Bot/'
     if link.startswith(prefix):
-        return root/link[len(prefix):].replace('/blob/main/','/').replace('/tree/main/','/')
+        rel=link[len(prefix):]
+        if re.fullmatch(r'[^/]+/commit/[0-9a-f]{7,40}',rel):
+            # A historical commit URL has no corresponding checkout file.
+            return root/rel.split('/')[0]
+        return root/rel.replace('/blob/main/','/').replace('/tree/main/','/')
     if not link or '://' in link:
         return doc
     return doc.parent/link
