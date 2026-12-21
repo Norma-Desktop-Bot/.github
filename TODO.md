@@ -10,6 +10,14 @@
 - [ ] M4 实测电源、限位和保护开关，按单轴、双轴、闭壳顺序验收。
 - [ ] M5 按两周计划记录记忆误判、自然互动和真实成本，决定是否整合机身音频。
 
+## 陪伴软件的下一轮验收
+
+[Core 任务](https://github.com/Norma-Desktop-Bot/norma-core/blob/main/TODO.md) · [Studio 任务](https://github.com/Norma-Desktop-Bot/norma-studio/blob/main/TODO.md) · [表情动作学习综述](https://github.com/Norma-Desktop-Bot/norma-core/blob/main/docs/13-expression-learning-review.md)
+
+- [ ] 性格与养成。跨天回放同一场景，验证角色稳定、情绪消退、用户专属问候和重置。
+- [ ] 长期陪伴。跨仓验证多兴趣、共同经历、纠错与忘记，跟进话题受用户开关、免打扰和拒绝约束。
+- [ ] 表情动作学习。先做片段盲选与标注工具，再试标和训练独立选择器。同台词盲测和错配报告通过后再考虑接入。
+
 ## 2026-12-21 复测记录
 
 以下版本从 GitHub 克隆到新目录后复测，沿用本机依赖和权重缓存。macOS ARM64，Python 3.13，Node 22，Zig 0.14.1 提供 C 编译器，PlatformIO espressif32 6.12.0。硬件模型另用 Python 3.12 重建。
