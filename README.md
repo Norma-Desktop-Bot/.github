@@ -25,7 +25,7 @@ done
 
 ## 复测
 
-在五个仓库的父目录运行 `python3 -B .github/verify.py`。基础项要求 Python 3.11+ 与 Node 22，检查跨仓文档、三份 GLB 数据、Core 单元测试及 Studio 的动作、按键、录音状态。
+在五个仓库的父目录运行 `python3 -B .github/verify.py`。基础项要求 Python 3.11+ 与 Node 22，检查跨仓文档、GLB 与两个离线页面、Core 单元测试及 Studio 的动作、按键、录音状态。另用模拟示范核对[三维练习室](https://github.com/Norma-Desktop-Bot/norma-studio/blob/main/design/expression.html)与 Core 的 15 组预测和备用预设。详见[训练方案](https://github.com/Norma-Desktop-Bot/norma-core/blob/main/docs/14-expression-control.md)。
 
 可独立追加下列选项。检查不会自动连接或刷写板卡。
 

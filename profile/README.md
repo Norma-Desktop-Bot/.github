@@ -2,7 +2,7 @@
 
 一只会说普通话、能记住偏好、摸摸头就有回应的 DIY 桌面宠物。先用电脑跑通对话和三维表情，再把眼神、按键和动作逐步搬进实体。
 
-[表情动作学习综述](https://github.com/Norma-Desktop-Bot/norma-core/blob/main/docs/13-expression-learning-review.md) · [陪伴 Agent 与跨仓待办](https://github.com/Norma-Desktop-Bot/.github/blob/main/TODO.md)
+[表情训练与本机实验](https://github.com/Norma-Desktop-Bot/norma-core/blob/main/docs/14-expression-control.md) · [三维练习室](https://github.com/Norma-Desktop-Bot/norma-studio/blob/main/design/expression.html) · [学习综述](https://github.com/Norma-Desktop-Bot/norma-core/blob/main/docs/13-expression-learning-review.md) · [跨仓待办](https://github.com/Norma-Desktop-Bot/.github/blob/main/TODO.md)
 
 ```mermaid
 flowchart LR
